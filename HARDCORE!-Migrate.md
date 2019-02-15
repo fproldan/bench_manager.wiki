@@ -1,7 +1,5 @@
 HARDCORE!® Migrate es una opción de los sitios de test de ERPNext de Diamo que permite que el cambio de rama de una APP particular sea hecho como debe hacerse un buen cambio de rama, borrando todo rastros de la base de datos antes de migrar el sitio. En esta página se explicará cómo se debe proceder para llevar a cabo un buen HARDCORE!® Migrate.
 
-![](https://user-images.githubusercontent.com/4945122/52864186-5fef3880-3118-11e9-880b-670e0a66b0ae.png)
-
 
 ## Cambio de rama
 El cambio de rama es una de las funciones básicas del Bench Manager y se realiza desde el doctype App.
